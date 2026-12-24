@@ -54,8 +54,8 @@ print("=== 4. 고객별 총 주문액 ===")
 totals = {}  # 예: {"철수": 160000, ...}
 # TODO 4. 고객별로 주문 금액(할인 전)을 모두 더해 totals에 저장하고 출력하세요.
 for order in orders:
-    p = 0
     for list in order["items"].keys():
+        p = 0
         p += products[list]["price"] * order["items"][list]
         if order['name'] in totals: 
             totals[order['name']]+=p
