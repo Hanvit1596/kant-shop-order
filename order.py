@@ -19,6 +19,11 @@ orders = [
 
 print("=== 1. 주문별 금액 ===")
 # TODO 1. 주문마다 금액(가격 x 수량의 합)을 구해 출력하세요.
+for order in orders:
+    p = 0
+    for list in order["items"].keys():
+        p += products[list]["price"] * order["items"][list]
+    print(f"{order['id']}번 주문: {p}원")
 
 
 print("=== 2. 할인 적용 ===")
